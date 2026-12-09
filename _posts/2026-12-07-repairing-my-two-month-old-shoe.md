@@ -2,7 +2,7 @@
 layout: post
 title: Repairing my Two-Month-Old Shoe
 tags: [diy]
-image: /images/shoes/stiched.jpg
+image: /images/shoes/stitched.jpg
 ---
 
 Two months is just too short of a life for a pair of shoes. Especially for the $60 pair of [New Balance](https://www.amazon.com/dp/B079FDQXFP) shoes I wear on the daily.
