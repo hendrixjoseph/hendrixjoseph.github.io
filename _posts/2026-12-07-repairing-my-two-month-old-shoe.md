@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Repairing my Two-Month-Old Shoe
+title: Repairing My Two-Month-Old Shoe
 tags: [diy]
 image: /images/shoes/stitched.jpg
 ---
