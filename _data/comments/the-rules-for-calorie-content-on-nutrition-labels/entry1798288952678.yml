@@ -1,0 +1,11 @@
+message: Good breakdown of the 21 CFR 101.9 rounding increments. Another quirk
+  that catches people off guard when building labels from actual recipe weights
+  is that total calories and the macronutrient math (4/4/9 kcal per gram) often
+  look slightly off from each other after each line rounds separately—for
+  example, calories rounding to the nearest 5 or 10 while fat and carbs round to
+  the nearest gram. It's completely compliant under FDA rules, just confusing if
+  you try to reverse-calculate from the printed panel.
+name: Food Label Desk
+email: 1ce51bce94e6539b0f5f253c82b12745
+url: https://foodlabeldesk.com
+date: 1798288952678
