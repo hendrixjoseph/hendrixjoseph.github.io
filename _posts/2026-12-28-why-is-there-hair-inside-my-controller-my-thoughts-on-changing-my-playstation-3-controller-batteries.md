@@ -1,8 +1,8 @@
 ---
 layout: post
 title: Why is There Hair Inside My Controller? My Thoughts on Changing my Playstation 3 Controller Batteries
-tags: [diy]
-keywords: []
+tags: [diy, video games]
+keywords: [playstation 3 controller battery, playstation 3 controller, playstation 3 controller, ps3, dualshock 3]
 image: /images/playstation-3/controllers/pre-fix.jpg
 ---
 
