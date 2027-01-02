@@ -29,6 +29,7 @@ Otherwise backlinked on the following webpages:
 * [Adding Comment Functionality to my Static Jekyll Blog Using Staticman](https://www.henrycole.uk/2022/01/09/Adding-Comment-Functionality-to-My-Static-Jekyll-Blog-Using-Staticman.html#credits)
 * [Gigazine: ウォーキングとランニングではどちらが効率的に運動できるのか？ (Japanese)](https://gigazine.net/news/20240817-running-or-walking-efficient/)
 * [Gigazine: Which is more effective exercise: walking or running? (English)](https://gigazine.net/gsc_news/en/20240817-running-or-walking-efficient/)
+* [How do I unlock my Honda Civic radio code?](https://tpautorepair.net/how-do-i-unlock-my-honda-civic-radio-code/)
 * [How to Analyze Amazon Reviews: Climbing Shoe Sentiment Analysis in Python](https://medium.com/geekculture/analyzing-rock-climbing-shoe-amazon-reviews-cb3e12c91a67#c289)
 * [IT Home 跑步和走路时什么速度燃脂效率最高？新研究见解曝光 (Chinese)](https://www.ithome.com/0/788/093.htm)
 * ['ModuleNotFoundError: No module named 'fastai.vision' Solution 3](https://www.developerload.com/modulenotfounderror-no-module-named-39fastaivision39#solution_3)
@@ -51,6 +52,7 @@ Backlinked on the following webpages:
 
 * [23 Lazy and Painless Ways To Save Money Today](https://www.richmiser.com/ways-to-save-money/)
 * [How much can you earn from an Amazon Merch business?](https://www.nichepursuits.com/merch-informer-review/#How_much_can_you_earn_from_an_Amazon_Merch_business)
+* [Mar 12th, 2018 Features](https://rockstarfinance.com/mar-12th-2018)
 * [rskelton.com Tech Stack Details](https://rskelton.com/rskelton-tech-stack/)
 
 Listed in the following blog directories:
